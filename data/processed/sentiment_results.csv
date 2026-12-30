@@ -1,0 +1,4 @@
+post,sentiment_score,sentiment
+Apple stock is performing amazingly!,0.0,Neutral
+Microsoft is facing huge losses.,-0.1027,Negative
+Google announces a new product.,0.0,Neutral
